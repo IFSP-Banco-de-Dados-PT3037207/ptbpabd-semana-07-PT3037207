@@ -46,3 +46,5 @@ RETURN (
     WHERE i.name = @nome_instrutor
 );
 GO
+
+SELECT * FROM dbo.return_instructor_location('Gustafsson');
